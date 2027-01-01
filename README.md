@@ -15,7 +15,7 @@ This code allows selecting assets and specifying their quantities using ticker s
 
 - Example using the Magnificent Seven (Stocks):
 
-![screenshot](img/671178ec-0024-470a-861e-c8dc7cba20d0.jpg)
+(img/671178ec-0024-470a-861e-c8dc7cba20d0.jpg)
 
 <img width="1014" height="547" alt="img1" src="https://github.com/user-attachments/assets/7cf7e61d-3ac9-4782-8815-1d15d33b610d" />
 (img/img1.png)
