@@ -7,7 +7,7 @@ Notebook created by [Annetta Mehrvarz](https://tbc)
 ---
 
 <img width="1246" height="547" alt="img9" src="https://github.com/user-attachments/assets/5ccd9359-7f46-49e1-b42d-b33cd934a1c0" />
-(img/img9.png)
+
 
 
 ## Choose your assets
@@ -18,7 +18,7 @@ This code allows selecting assets and specifying their quantities using ticker s
 (img/671178ec-0024-470a-861e-c8dc7cba20d0.jpg)
 
 <img width="1014" height="547" alt="img1" src="https://github.com/user-attachments/assets/7cf7e61d-3ac9-4782-8815-1d15d33b610d" />
-(img/img1.png)
+
 
 ## Choose Parameters for Simulation
 By default, periods is set to 252 days, representing a typical trading year in the stock market, and simulations is set to 1000 runs. Users can customize these parameters to suit their preferences.
