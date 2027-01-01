@@ -50,7 +50,7 @@ $$
 \mathbf{L} \text{ such that } \mathbf{C} = \mathbf{L} \mathbf{L}^\top
 $$
 
-![screenshot](img/img8.png)
+!(img/img8.png)
 
 ---
 
