@@ -6,7 +6,7 @@ Notebook created by [Annetta Mehrvarz](https://tbc)
 
 ---
 
-!<img width="1246" height="547" alt="img9" src="https://github.com/user-attachments/assets/5ccd9359-7f46-49e1-b42d-b33cd934a1c0" />
+<img width="1246" height="547" alt="img9" src="https://github.com/user-attachments/assets/5ccd9359-7f46-49e1-b42d-b33cd934a1c0" />
 (img/img9.png)
 
 
