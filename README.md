@@ -8,7 +8,7 @@ Notebook created by [Annetta Mehrvarz](https://tbc)
 
 !<img width="1246" height="547" alt="img9" src="https://github.com/user-attachments/assets/5ccd9359-7f46-49e1-b42d-b33cd934a1c0" />
 (img/img9.png)
-<img width="1014" height="547" alt="img1" src="https://github.com/user-attachments/assets/bc04d7b9-b888-4b04-9d05-a9bb01281e8b" />
+
 
 ## Choose your assets
 This code allows selecting assets and specifying their quantities using ticker symbols from the Yahoo Finance API. For missing or unknown tickers, check the [Yahoo Finance Website](https://finance.yahoo.com). Start by running the following code cell and you will be able to input the assets.
