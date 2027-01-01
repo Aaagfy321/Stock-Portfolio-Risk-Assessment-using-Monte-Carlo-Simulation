@@ -1,7 +1,7 @@
 # Stock-Portfolio-Risk-Assessment-using-Monte-Carlo-Simulation
-Notebook created by Annetta Mehrvarz  Disclaimer: This notebook should be used as a tool for scenario analysis and risk assessment, not as a standalone forecast.
+Disclaimer: This notebook should be used as a tool for scenario analysis and risk assessment, not as a standalone forecast.
 Stock Portfolio Risk Assessment using Monte Carlo Simulation
-Notebook created by Mattia Loszach
+Notebook created by Annetta Mehrvarz
 
 Disclaimer: This notebook should be used as a tool for scenario analysis and risk assessment, not as a standalone forecast.
 
