@@ -1,12 +1,14 @@
 # Stock Portfolio Risk Assessment using Monte Carlo Simulation
 
-Notebook created by [Mattia Loszach](https://mattia-loszach.com)
+Notebook created by [Annetta Mehrvarz](https://tbc)
 
 **Disclaimer:** This notebook should be used as a tool for scenario analysis and risk assessment, not as a standalone forecast.
 
 ---
 
-![screenshot](img/img9.png)
+!<img width="1246" height="547" alt="img9" src="https://github.com/user-attachments/assets/5ccd9359-7f46-49e1-b42d-b33cd934a1c0" />
+(img/img9.png)
+<img width="1014" height="547" alt="img1" src="https://github.com/user-attachments/assets/bc04d7b9-b888-4b04-9d05-a9bb01281e8b" />
 
 ## Choose your assets
 This code allows selecting assets and specifying their quantities using ticker symbols from the Yahoo Finance API. For missing or unknown tickers, check the [Yahoo Finance Website](https://finance.yahoo.com). Start by running the following code cell and you will be able to input the assets.
@@ -51,8 +53,8 @@ $$
 $$
 
 !(img/img8.png)
+<img width="645" height="547" alt="img8" src="https://github.com/user-attachments/assets/a574ee8a-6ddd-4cc0-b7fe-754fa723d099" />
 
----
 
 ### 3. **Random Sampling**
 For $n_{\text{simulations}}$ Monte Carlo simulations over $T$ periods, random standard normal variables are generated:
@@ -126,22 +128,29 @@ By combining graphical analysis and key metrics, Monte Carlo simulations allow i
 
 ## Some examples of visualizations/graphs in the Notebook
 
-![screenshot](img/img2.png)
+!<img width="1246" height="547" alt="img2" src="https://github.com/user-attachments/assets/42c113ff-e250-4754-afea-d02a0dd9e9df" />
+(img/img2.png)
 
-![screenshot](img/img4.png)
+!<img width="1246" height="547" alt="img4" src="https://github.com/user-attachments/assets/b49d4ab8-b6cb-4ed3-969d-8a1e9ecfbc83" />
+(img/img4.png)
 
-![screenshot](img/img5.png)
+!<img width="855" height="547" alt="img5" src="https://github.com/user-attachments/assets/a3b37d94-7f93-476f-b9b0-2f62375ea0f9" />
+(img/img5.png)
 
-![screenshot](img/img9.png)
+!<img width="1246" height="547" alt="img9" src="https://github.com/user-attachments/assets/bdb2da1a-f005-4c51-9eb5-9b16d1b1183f" />
+(img/img9.png)
 
-![screenshot](img/img7.png)
+!<img width="841" height="547" alt="img7" src="https://github.com/user-attachments/assets/6b3707e7-2b41-4f89-be0c-dc9b4ec5c487" />
+(img/img7.png)
 
-![screenshot](img/img6.png)
+!<img width="672" height="547" alt="img6" src="https://github.com/user-attachments/assets/525d9c60-6139-4daf-8e35-b653c7c13b2b" />
+(img/img6.png)
 
+!<img width="855" height="547" alt="img3" src="https://github.com/user-attachments/assets/f9cac39e-23c5-4013-90d4-f4ee7cce7fea" />
 
 ---
 
-© 2024 by Mattia Loszach
+© 2024 by Annetta Mehrvarz
 
 **Sources and References**
 - [Monte Carlo Simulation on Investopedia](https://www.investopedia.com/terms/m/montecarlosimulation.asp)
