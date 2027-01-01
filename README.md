@@ -128,25 +128,25 @@ By combining graphical analysis and key metrics, Monte Carlo simulations allow i
 
 ## Some examples of visualizations/graphs in the Notebook
 
-!<img width="1246" height="547" alt="img2" src="https://github.com/user-attachments/assets/42c113ff-e250-4754-afea-d02a0dd9e9df" />
+<img width="1246" height="547" alt="img2" src="https://github.com/user-attachments/assets/42c113ff-e250-4754-afea-d02a0dd9e9df" />
 
 
-!<img width="1246" height="547" alt="img4" src="https://github.com/user-attachments/assets/b49d4ab8-b6cb-4ed3-969d-8a1e9ecfbc83" />
+<img width="1246" height="547" alt="img4" src="https://github.com/user-attachments/assets/b49d4ab8-b6cb-4ed3-969d-8a1e9ecfbc83" />
 
 
-!<img width="855" height="547" alt="img5" src="https://github.com/user-attachments/assets/a3b37d94-7f93-476f-b9b0-2f62375ea0f9" />
+<img width="855" height="547" alt="img5" src="https://github.com/user-attachments/assets/a3b37d94-7f93-476f-b9b0-2f62375ea0f9" />
 
 
-!<img width="1246" height="547" alt="img9" src="https://github.com/user-attachments/assets/bdb2da1a-f005-4c51-9eb5-9b16d1b1183f" />
+<img width="1246" height="547" alt="img9" src="https://github.com/user-attachments/assets/bdb2da1a-f005-4c51-9eb5-9b16d1b1183f" />
 
 
-!<img width="841" height="547" alt="img7" src="https://github.com/user-attachments/assets/6b3707e7-2b41-4f89-be0c-dc9b4ec5c487" />
+<img width="841" height="547" alt="img7" src="https://github.com/user-attachments/assets/6b3707e7-2b41-4f89-be0c-dc9b4ec5c487" />
 
 
-!<img width="672" height="547" alt="img6" src="https://github.com/user-attachments/assets/525d9c60-6139-4daf-8e35-b653c7c13b2b" />
+<img width="672" height="547" alt="img6" src="https://github.com/user-attachments/assets/525d9c60-6139-4daf-8e35-b653c7c13b2b" />
 
 
-!<img width="855" height="547" alt="img3" src="https://github.com/user-attachments/assets/f9cac39e-23c5-4013-90d4-f4ee7cce7fea" />
+<img width="855" height="547" alt="img3" src="https://github.com/user-attachments/assets/f9cac39e-23c5-4013-90d4-f4ee7cce7fea" />
 
 ---
 
